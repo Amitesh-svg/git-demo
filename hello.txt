@@ -1,2 +1,2 @@
-hello git!
-bye git!
+this is new from update branch
+This is new from update branch.
